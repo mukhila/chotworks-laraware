@@ -1,0 +1,27 @@
+{
+    "name": "chotworks/laraware",
+    "description": "Utilities library for Laravel",
+    "type": "library",
+ 
+    "require": {
+        "php": ">=5.4.0",
+        "laravel/framework": ">=5.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "ChotWorks\\Laraware\\": "src/"
+        },
+        "files": [
+            "src/helpers/helpers.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ChotWorks\\Laraware\\LarawareMiscServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
